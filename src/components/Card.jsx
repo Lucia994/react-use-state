@@ -1,3 +1,4 @@
+import { languages } from "../data/languages";
 export default function Card() {
   return (
     <div>
