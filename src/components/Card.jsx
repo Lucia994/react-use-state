@@ -1,10 +1,10 @@
 import { languages } from "../data/languages";
-export default function Card() {
+
+export default function Card({ title, description }) {
   return (
-    <div>
-      <h3>
-        <p></p>
-      </h3>
+    <div className="card">
+      <h3>{title}</h3>
+      <p>{description}</p>
     </div>
   );
 }
